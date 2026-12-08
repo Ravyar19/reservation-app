@@ -89,17 +89,17 @@ export default function Home() {
 
   return (
     <div className="flex justify-center items-center h-screen">
-      <form class="w-full max-w-lg" onSubmit={handleSubmit}>
-        <div class="flex flex-wrap -mx-3 mb-6">
-          <div class="w-full md:full px-3 mb-6 md:mb-0">
+      <form className="w-full max-w-lg" onSubmit={handleSubmit}>
+        <div className="flex flex-wrap -mx-3 mb-6">
+          <div className="w-full md:full px-3 mb-6 md:mb-0">
             <label
-              class="block text-right uppercase tracking-wide text-gray-700 text-lg  mb-2"
-              for="grid-first-name"
+              className="block text-right uppercase tracking-wide text-gray-700 text-lg  mb-2"
+              htmlFor="grid-first-name"
             >
               ناو
             </label>
             <input
-              class="appearance-none text-right block w-full bg-gray-200 text-gray-700 border border-red-500 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white"
+              className="appearance-none text-right block w-full bg-gray-200 text-gray-700 border border-red-500 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white"
               id="grid-first-name"
               type="text"
               value={firstName}
@@ -108,11 +108,11 @@ export default function Home() {
             />
           </div>
         </div>
-        <div class="flex flex-wrap -mx-3 mb-6">
-          <div class="w-1/2 px-3">
+        <div className="flex flex-wrap -mx-3 mb-6">
+          <div className="w-1/2 px-3">
             <label
-              class="block text-right uppercase tracking-wide text-gray-700 text-lg mb-2"
-              for="grid-first-name"
+              className="block text-right uppercase tracking-wide text-gray-700 text-lg mb-2"
+              htmlFor="grid-first-name"
             >
               کات (بۆ)
             </label>
@@ -126,10 +126,10 @@ export default function Home() {
               {generateTimeOptions()}
             </select>
           </div>
-          <div class="w-1/2 px-3">
+          <div className="w-1/2 px-3">
             <label
-              class="block text-right uppercase tracking-wide text-gray-700 text-lg mb-2"
-              for="grid-first-name"
+              className="block text-right uppercase tracking-wide text-gray-700 text-lg mb-2"
+              htmlFor="grid-first-name"
             >
               کات (لە)
             </label>
@@ -144,16 +144,16 @@ export default function Home() {
             </select>
           </div>
         </div>
-        <div class="flex flex-wrap -mx-3 mb-6">
-          <div class="w-full px-3">
+        <div className="flex flex-wrap -mx-3 mb-6">
+          <div className="w-full px-3">
             <label
-              class="block uppercase tracking-wide text-right text-gray-700 text-lg mb-2"
-              for="grid-password"
+              className="block uppercase tracking-wide text-right text-gray-700 text-lg mb-2"
+              htmlFor="grid-password"
             >
               ژمارەی تەلەفون
             </label>
             <input
-              class="appearance-none block w-full text-right bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
+              className="appearance-none block w-full text-right bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
               id="grid-password"
               type="number"
               value={phoneNumber}
@@ -162,16 +162,16 @@ export default function Home() {
             />
           </div>
         </div>
-        <div class="flex flex-wrap -mx-3 mb-6">
-          <div class="w-full px-3">
+        <div className="flex flex-wrap -mx-3 mb-6">
+          <div className="w-full px-3">
             <label
-              class="block uppercase tracking-wide text-right text-gray-700 text-lg mb-2"
-              for="grid-password"
+              className="block uppercase tracking-wide text-right text-gray-700 text-lg mb-2"
+              htmlFor="grid-password"
             >
               نرخ
             </label>
             <input
-              class="appearance-none block w-full text-right bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
+              className="appearance-none block w-full text-right bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
               id="grid-password"
               type="number"
               value={actuallPrice}
@@ -180,16 +180,16 @@ export default function Home() {
             />
           </div>
         </div>
-        <div class="flex flex-wrap -mx-3 mb-6">
-          <div class="w-full px-3">
+        <div className="flex flex-wrap -mx-3 mb-6">
+          <div className="w-full px-3">
             <label
-              class="block uppercase tracking-wide text-right text-gray-700 text-lg mb-2"
-              for="grid-password"
+              className="block uppercase tracking-wide text-right text-gray-700 text-lg mb-2"
+              htmlFor="grid-password"
             >
               پێشەکی
             </label>
             <input
-              class="appearance-none block w-full text-right bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
+              className="appearance-none block w-full text-right bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
               id="grid-password"
               type="number"
               value={price}
@@ -199,12 +199,12 @@ export default function Home() {
           </div>
         </div>
 
-        <div class="flex flex-wrap -mx-3 mb-6">
-          <div class="w-full px-3">
-            <div class="relative">
+        <div className="flex flex-wrap -mx-3 mb-6">
+          <div className="w-full px-3">
+            <div className="relative">
               <label
-                class="block uppercase tracking-wide text-right text-gray-700 text-lg mb-2"
-                for="grid-state"
+                className="block uppercase tracking-wide text-right text-gray-700 text-lg mb-2"
+                htmlFor="grid-state"
               >
                 جۆری ئاهەنگ
               </label>
@@ -212,7 +212,7 @@ export default function Home() {
                 value={type}
                 onChange={(e) => setType(e.target.value)}
                 required
-                class="block appearance-none w-full text-right bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
+                className="block appearance-none w-full text-right bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
                 id="grid-state"
               >
                 <option value="">Type</option>
@@ -225,20 +225,20 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div class="flex flex-wrap -mx-3 mb-2">
-          <div class="w-full md:w-1/3 px-3 mb-6 md:mb-0 mt-1">
+        <div className="flex flex-wrap -mx-3 mb-2">
+          <div className="w-full md:w-1/3 px-3 mb-6 md:mb-0 mt-1">
             <label
-              class="block uppercase tracking-wide text-right text-gray-700 text-xs font-bold mb-2"
-              for="grid-state"
+              className="block uppercase tracking-wide text-right text-gray-700 text-xs font-bold mb-2"
+              htmlFor="grid-state"
             >
               کات
             </label>
-            <div class="relative">
+            <div className="relative">
               <select
                 value={time}
                 onChange={(e) => setTime(e.target.value)}
                 required
-                class="block appearance-none w-full text-center bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
+                className="block appearance-none w-full text-center bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
                 id="grid-state"
               >
                 <option value="">Select time</option>
@@ -246,9 +246,9 @@ export default function Home() {
                 <option value="ئێواران">ئێواران</option>
                 <option value="شەوان">شەوان</option>
               </select>
-              <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700">
+              <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700">
                 <svg
-                  class="fill-current h-4 w-4"
+                  className="fill-current h-4 w-4"
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 20 20"
                 >
@@ -257,11 +257,11 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div class="w-full md:w-1/3 px-3 mb-6 md:mb-0">
-            <label class="block text-right uppercase tracking-wide text-gray-700 text-xs font-bold mb-2 mt-1">
+          <div className="w-full md:w-1/3 px-3 mb-6 md:mb-0">
+            <label className="block text-right uppercase tracking-wide text-gray-700 text-xs font-bold mb-2 mt-1">
               ڕۆژ
               <input
-                class="block appearance-none w-full bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500 mt-2"
+                className="block appearance-none w-full bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500 mt-2"
                 id="grid-state"
                 type="date"
                 value={date}
@@ -270,10 +270,10 @@ export default function Home() {
               />
             </label>
           </div>
-          <div class="w-full md:w-1/3 px-3 mb-6 md:mb-0">
+          <div className="w-full md:w-1/3 px-3 mb-6 md:mb-0">
             <label
               htmlFor="sheetName"
-              class="block text-right uppercase tracking-wide text-gray-700 text-xs font-bold mb-2 mt-1"
+              className="block text-right uppercase tracking-wide text-gray-700 text-xs font-bold mb-2 mt-1"
             >
               مانگ
             </label>
@@ -283,7 +283,7 @@ export default function Home() {
               value={sheetName}
               onChange={(e) => setSheetName(e.target.value)}
               required
-              class="block  appearance-none w-full bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
+              className="block  appearance-none w-full bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500"
             >
               <option value="">--Select Sheet--</option>
               {Array.from({ length: 12 }, (_, i) => i + 1).map(

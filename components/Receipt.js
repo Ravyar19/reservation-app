@@ -29,8 +29,8 @@ const Receipt = ({
   }, []);
   return (
     <div>
-      <div class="flex flex-col min-h-screen">
-        <div class=" m-0 bg-black text-white p-3 flex justify-between">
+      <div className="flex flex-col min-h-screen">
+        <div className=" m-0 bg-black text-white p-3 flex justify-between">
           <div className="flex flex-col ml-10 justify-center items-start ">
             <div className="flex space-x-3">
               <Image src={fb} width={25} />
@@ -41,7 +41,7 @@ const Receipt = ({
               <p className="font-bold">Oscar___Hall</p>
             </div>
           </div>
-          <div class="flex flex-col items-center justify-center">
+          <div className="flex flex-col items-center justify-center">
             <Image src={logo} width={150} />
             <p>ناونیشان- شەقامی گشتی سەرچنار</p>
           </div>
@@ -62,42 +62,42 @@ const Receipt = ({
             یەکترناسینی کۆلێژ و پەیمانگاکان - کۆڕ - کۆبونەوە
           </p>
         </div>
-        <div class="flex justify-center items-center bg-white flex-grow flex-shrink mt-5">
-          <div class="receipt-wrapper  bg-gray-100 rounded-lg shadow-md p-12">
-            <div class="receipt text-center">
-              <p class="mb-2 text-xl">
-                <span class="font-semibold ">ژمارەی پسوڵە :</span>{" "}
+        <div className="flex justify-center items-center bg-white flex-grow flex-shrink mt-5">
+          <div className="receipt-wrapper  bg-gray-100 rounded-lg shadow-md p-12">
+            <div className="receipt text-center">
+              <p className="mb-2 text-xl">
+                <span className="font-semibold ">ژمارەی پسوڵە :</span>{" "}
                 {receiptNumber}
               </p>
 
-              <p class="mb-2 text-xl">
-                <span class="font-semibold">ناو :</span> {firstName}
+              <p className="mb-2 text-xl">
+                <span className="font-semibold">ناو :</span> {firstName}
               </p>
-              <p class="mb-2 text-xl">
-                <span class="font-semibold">بۆ مەبەستی :</span> {type}
-              </p>
-
-              <p class="mb-2 text-xl">
-                <span class="font-semibold ">ڕۆژ :</span> {date}
+              <p className="mb-2 text-xl">
+                <span className="font-semibold">بۆ مەبەستی :</span> {type}
               </p>
 
-              <p class="mb-2 text-xl">
-                <span class="font-semibold"> ژمارەی تەلەفون :</span>{" "}
+              <p className="mb-2 text-xl">
+                <span className="font-semibold ">ڕۆژ :</span> {date}
+              </p>
+
+              <p className="mb-2 text-xl">
+                <span className="font-semibold"> ژمارەی تەلەفون :</span>{" "}
                 {phoneNumber}
               </p>
 
-              <p class="mb-2 text-xl">
-                <span class="font-semibold">کات :</span> {timeFrom} - {timeTo}
+              <p className="mb-2 text-xl">
+                <span className="font-semibold">کات :</span> {timeFrom} - {timeTo}
               </p>
-              <p class="mb-4 text-xl">
-                <span class="font-semibold">نرخ :</span> {actuallPrice} (هەزار
+              <p className="mb-4 text-xl">
+                <span className="font-semibold">نرخ :</span> {actuallPrice} (هەزار
                 دینار)
               </p>
-              <p class="mb-4 text-xl">
-                <span class="font-semibold">پێشەکی :</span> {price} (هەزار
+              <p className="mb-4 text-xl">
+                <span className="font-semibold">پێشەکی :</span> {price} (هەزار
                 دینار)
               </p>
-              <hr class="mb-4" />
+              <hr className="mb-4" />
             </div>
           </div>
         </div>
@@ -127,7 +127,7 @@ const Receipt = ({
           </p>
         </div>
 
-        <div class="flex justify-between mx-15 px-20 items-center bg-white flex-grow flex-shrink ">
+        <div className="flex justify-between mx-15 px-20 items-center bg-white flex-grow flex-shrink ">
           <div className="mt-10">
             <p className="font-bold">: ئیدارەی هۆڵ</p>
             <p className="space-x-6 font-bold">

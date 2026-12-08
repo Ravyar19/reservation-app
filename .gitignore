@@ -25,7 +25,12 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env*.local
+.env*
+!.env.example
+
+# Google service account key - never commit
+credentials.json
+*-credentials.json
 
 # vercel
 .vercel
